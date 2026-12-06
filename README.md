@@ -86,7 +86,7 @@ A self-initiated capstone build - a five-page responsive coffee shop website wit
 ## 📬 Contact & Connect
 
 - 📧 Email: [smmtorres6@gmail.com](mailto:smmtorres6@gmail.com)
-- 💼 LinkedIn: [www.linkedin.com/in/sebastian-meza-torres-62587433b](https://www.linkedin.com/in/sebastian-meza-torres-62587433b)
+- 💼 LinkedIn: [www.linkedin.com/in/sebastian-meza-torres](https://www.linkedin.com/in/sebastian-meza-torres)
 - 💻 GitHub: [github.com/SebMezaTor](https://github.com/SebMezaTor)
 
 
