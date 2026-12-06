@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Montserrat+SemiBold&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Sebastian!+%F0%9F%91%8B)](https://git.io/typing-svg)
 
-## Front-End Web Developer | HTML • CSS • JavaScript • WordPress • Figma
+## Front-End Web Developer | ASU Graduate (BAS) | HTML • CSS • JavaScript • WordPress • Figma
 
 ## 🙋🏻‍♂️ About Me
 
