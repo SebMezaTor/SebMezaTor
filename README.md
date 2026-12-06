@@ -1,15 +1,15 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Montserrat+SemiBold&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Sebastian!+%F0%9F%91%8B)](https://git.io/typing-svg)
 
-## Front-End Web Developer | ASU GIT Student
+## Front-End Web Developer | HTML • CSS • JavaScript • WordPress • Figma
 
 ## 🙋🏻‍♂️ About Me
 
 I am a front-end web developer focused on building responsive, accessible, and visually intentional websites. I work with semantic HTML, CSS, and JavaScript - writing clean code that holds up across every screen size.
 
-- Currently learning: JavaScript (deepening my understanding) and picking up React and Bootstrap
-- Currently working on: Little Embers Café - a multi-page responsive coffee shop website
+- Currently learning: JavaScript (deepening my understanding) and picking up React and Bootstrap.
+- Looking for my first front-end role.
 - Open to collaborating on: front-end projects, creative web builds, and student work.
-- Fun fact: Huge Overwatch fan and a lifelong Dragon Ball fan
+- Fun fact: Huge Overwatch fan and a lifelong Dragon Ball fan.
 
 ## 🏆 Achievements
 - 🎖️ President's List - Rio Salado College
